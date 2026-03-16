@@ -1,0 +1,7 @@
+Train/
+Test/
+dataset/
+.ipynb_checkpoints/
+*.jpg
+*.png
+*.jpeg
